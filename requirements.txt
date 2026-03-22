@@ -1,0 +1,7 @@
+# Flask 链接小工具（短链 + 二维码）
+# Python 3.10+ 推荐；云主机 Ubuntu 24.04 / 鲲鹏 ARM 可用 pip 安装
+flask>=3.0.0
+qrcode[pil]>=7.4.2
+
+# 生产环境可选（云主机长期运行推荐）:
+# gunicorn>=23.0.0
